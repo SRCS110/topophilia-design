@@ -12,6 +12,6 @@ This site is connected to the SRCS editor. Clients edit at `https://www.topophil
 - Never mark `<head>`, nav structure, scripts, schema JSON-LD, or anything inside another editable area.
 - Text areas that need line breaks need `white-space: pre-line` in CSS.
 - Every page with editable areas needs the loader before `</body>`:
-  `<script src="https://cms.srcs.online/loader.js" data-site="topophilia-design" defer></script>`
+  `<script src="https://cms.srcsdesign.com/loader.js" data-site="topophilia-design" defer></script>`
 
 Check the markup with `node <srcs-cms>/tools/check-site.mjs .` before pushing.
